@@ -29,12 +29,21 @@ Node* ConvertARR2LL(vector<int> &arr){
     return head;
 };
 
-int main(){
-    vector<int> arr = {12,4,76,2};
-    Node* head = ConvertARR2LL(arr);
+int lengthofll(Node* head){
+    int cnt = 0;
     Node* temp = head;
     while(temp){
-        cout << temp-> data<<" ";
-        temp = temp-> next;
+        temp = temp->next;
+        cnt++;
     }
+    return cnt;
+}
+
+
+
+int main(){
+    vector<int> arr = {12,4,76,2};
+    Node* head = ConvertARR2LL(arr);       //get the head and then traverse 
+    cout << lengthofll(head);
+    
 }

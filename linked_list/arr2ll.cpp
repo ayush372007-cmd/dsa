@@ -23,7 +23,7 @@ Node* ConvertARR2LL(vector<int> &arr){
     Node* mover = head;
     for(int i = 1; i < arr.size();i++){
         Node* temp = new Node(arr[i]);
-        mover -> next = temp;
+        mover -> next = temp;        //the next pointer stored inside the Node that mover points to
         mover = temp;
     }
     return head;
