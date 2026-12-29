@@ -28,6 +28,6 @@ public:
             current = current->prev;
             
         }
-        return prevNode
+        return prevNode;
     }
 };
