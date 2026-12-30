@@ -21,16 +21,16 @@ public:
             int sum = carry;
 
             if(cur1!= nullptr){
-                sum+=cur1;
+                sum+=cur1->val;
                 cur1 = cur1->next;
             }
             if(cur2!= nullptr){
-                sum+=cur2;
+                sum+=cur2->val;
                 cur2 = cur2->next;
             }
 
             carry = sum/10;
-            cur->next = newNode(sum%10);
+            cur->next = new ListNode(sum%10);
             cur = cur->next;
         }
 

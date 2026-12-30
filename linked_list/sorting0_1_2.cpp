@@ -1,5 +1,3 @@
-#include <bits/stdc++.h>
-using namespace std;
 
 class ListNode{
   public:
@@ -21,9 +19,9 @@ class Solution {
 
         ListNode* current = head;
 
-        ListNode* zeroTail = &zeroDummy;
-        ListNode* oneTail = &oneDummy;
-        ListNode* twoTail = &twoDummy;
+        ListNode* zeroTail = zeroDummy;
+        ListNode* oneTail = oneDummy;
+        ListNode* twoTail = twoDummy;
 
         while(current!=nullptr){
             if(current->data == 0){
